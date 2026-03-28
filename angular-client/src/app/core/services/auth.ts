@@ -41,7 +41,7 @@ export class AuthService {
   logout(): void {
     this.userSubject.next(null);
     this.storageService.removeUser();
-    this.router.navigate(['/auth/login']);
+    this.router.navigate(['/auth/signin']);
   }
 
   private handleAuth(authResponse: AuthResponse): void {
